@@ -35,4 +35,4 @@ This product is a AI based DISCOM software product used by power distribution co
 	Editing, Reviewing and publishing PRDC NEWSLETTER and also worked as part of the design team. Four issues released till date ([www.prdcinfotech.com/newsletter](http://www.prdcinfotech.com/newsletter) ) 
 
 ### PRDC ONLINE MARKETING LEAD AND PUBLICATIONS
-	Developing the marketing collaterals, whitepapers, and product promotional video scripts of PRDC.
+	Developing the marketing collaterals, whitepapers, and product promotional video scripts of PRDC.(https://www.linkedin.com/in/prdc-marketing-3093441b3/recent-activity/all/)
